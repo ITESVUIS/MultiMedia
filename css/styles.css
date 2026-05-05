@@ -1,0 +1,262 @@
+/* GenMedia Learn — warm editorial theme (replaces previous cool/teal look) */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&family=Source+Sans+3:wght@400;600;700&display=swap");
+
+/* Bootstrap token overrides for this skin */
+:root {
+  --bs-primary: #c65d3b;
+  --bs-primary-rgb: 198, 93, 59;
+  --bs-link-color: #1b4332;
+  --bs-link-hover-color: #0f241c;
+
+  --gmp-ink: #2b1d12;
+  --gmp-ink-soft: #4a362a;
+  --gmp-muted: #6e5a4f;
+  --gmp-paper-0: #fbf6ef;
+  --gmp-paper-1: #f3e7d8;
+  --gmp-paper-2: #ead7c4;
+  --gmp-forest: #1b4332;
+  --gmp-forest-2: #2d6a4f;
+  --gmp-terracotta: #c65d3b;
+  --gmp-gold: #d4a017;
+  --gmp-surface: rgba(255, 255, 255, 0.72);
+  --gmp-border: rgba(43, 29, 18, 0.14);
+  --gmp-shadow: 0 16px 42px rgba(43, 29, 18, 0.12);
+  --gmp-shadow-hover: 0 22px 56px rgba(43, 29, 18, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.theme-editorial {
+  font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--gmp-ink);
+  background: radial-gradient(900px 520px at 12% 0%, rgba(212, 160, 23, 0.18), transparent 55%),
+    radial-gradient(800px 520px at 88% 10%, rgba(45, 106, 79, 0.14), transparent 52%),
+    linear-gradient(180deg, var(--gmp-paper-0), var(--gmp-paper-1) 45%, var(--gmp-paper-2) 100%);
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+.gmp-section-title,
+.display-5 {
+  font-family: Fraunces, Georgia, "Times New Roman", serif;
+  letter-spacing: 0.01em;
+}
+
+/* Navbar: light band + forest text */
+.gmp-navbar {
+  background: rgba(251, 246, 239, 0.92) !important;
+  border-bottom: 1px solid var(--gmp-border);
+  backdrop-filter: blur(12px);
+}
+
+.gmp-navbar .navbar-toggler {
+  border-color: rgba(27, 67, 50, 0.25);
+}
+
+.gmp-navbar .navbar-toggler-icon {
+  filter: invert(22%) sepia(15%) saturate(1200%) hue-rotate(98deg) brightness(92%) contrast(92%);
+}
+
+.gmp-brand-title {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  font-family: Fraunces, Georgia, serif;
+  background: linear-gradient(90deg, var(--gmp-forest), var(--gmp-forest-2), var(--gmp-terracotta));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gmp-nav-link {
+  color: var(--gmp-muted) !important;
+  font-weight: 600;
+}
+
+.gmp-nav-link:hover,
+.gmp-nav-link:focus {
+  color: var(--gmp-forest) !important;
+}
+
+.gmp-nav-link.active {
+  color: var(--gmp-ink) !important;
+  box-shadow: inset 0 -2px 0 var(--gmp-terracotta);
+}
+
+/* Hero uses your exported hero JPEG */
+.gmp-hero {
+  position: relative;
+  min-height: 72vh;
+  display: grid;
+  align-items: end;
+  padding-top: 5.75rem;
+  padding-bottom: 3.5rem;
+  background-image: linear-gradient(120deg, rgba(251, 246, 239, 0.9), rgba(243, 231, 216, 0.82)),
+    url("../assets/images/STYLE_PREFIX_Abstract_her...t_calmer_for_text_overlay.jpeg");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--gmp-border);
+}
+
+.gmp-hero__inner {
+  position: relative;
+  z-index: 1;
+}
+
+.gmp-hero__backdrop {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(700px 420px at 18% 18%, rgba(212, 160, 23, 0.14), transparent 60%),
+    radial-gradient(660px 420px at 82% 24%, rgba(27, 67, 50, 0.12), transparent 58%);
+  pointer-events: none;
+}
+
+.gmp-lead {
+  color: var(--gmp-ink-soft);
+  max-width: 62ch;
+}
+
+.gmp-card {
+  background: var(--gmp-surface);
+  border: 1px solid var(--gmp-border);
+  border-radius: 1.15rem;
+  box-shadow: var(--gmp-shadow);
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.gmp-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(198, 93, 59, 0.35);
+  box-shadow: var(--gmp-shadow-hover);
+}
+
+.gmp-dot {
+  color: var(--gmp-terracotta);
+  font-weight: 700;
+}
+
+.gmp-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(27, 67, 50, 0.18);
+  color: var(--gmp-forest);
+  background: rgba(255, 255, 255, 0.55);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.gmp-footnote {
+  color: var(--gmp-muted);
+  font-size: 0.92rem;
+}
+
+a {
+  color: var(--gmp-forest-2);
+  text-decoration-color: rgba(45, 106, 79, 0.35);
+}
+
+a:hover {
+  color: var(--gmp-forest);
+}
+
+.gmp-disclosure {
+  border-left: 4px solid var(--gmp-gold);
+  background: rgba(212, 160, 23, 0.12);
+}
+
+/* Links inside disclosure still readable */
+.gmp-disclosure a {
+  color: var(--gmp-forest);
+  font-weight: 600;
+}
+
+figure figcaption {
+  color: var(--gmp-muted);
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+/* Section rhythm */
+.section-ruled {
+  border-top: 1px solid rgba(43, 29, 18, 0.1) !important;
+}
+
+/* Table skin */
+.gmp-table-wrap {
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--gmp-border);
+}
+
+.table.gmp-table {
+  --bs-table-bg: rgba(255, 255, 255, 0.65);
+  --bs-table-striped-bg: rgba(234, 215, 196, 0.35);
+  --bs-table-hover-bg: rgba(212, 160, 23, 0.12);
+  color: var(--gmp-ink);
+}
+
+.table.gmp-table thead {
+  background: rgba(27, 67, 50, 0.08);
+}
+
+/* Video frame */
+.gmp-video-frame {
+  border: 1px solid var(--gmp-border);
+  box-shadow: var(--gmp-shadow);
+  border-radius: 1rem;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* Buttons: keep Bootstrap primary but tune outline companion */
+.btn-outline-light {
+  --bs-btn-color: var(--gmp-forest);
+  --bs-btn-border-color: rgba(27, 67, 50, 0.35);
+  --bs-btn-hover-bg: rgba(27, 67, 50, 0.08);
+  --bs-btn-hover-border-color: rgba(27, 67, 50, 0.45);
+  --bs-btn-hover-color: var(--gmp-forest);
+  --bs-btn-active-bg: rgba(27, 67, 50, 0.12);
+  --bs-btn-active-border-color: rgba(27, 67, 50, 0.55);
+  --bs-btn-active-color: var(--gmp-forest);
+}
+
+footer.border-secondary {
+  border-color: rgba(43, 29, 18, 0.12) !important;
+}
+
+code {
+  color: #7a2e1a;
+  background: rgba(234, 215, 196, 0.55);
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.35rem;
+}
+
+/* Numbered list on light pages (process.html) */
+.gmp-list-item {
+  color: var(--gmp-ink) !important;
+  border-color: var(--gmp-border) !important;
+}
+
+.gmp-kicker {
+  color: var(--gmp-forest-2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .gmp-card {
+    transition: none;
+  }
+
+  .gmp-card:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Workflow — GenMedia Learn</title>
+    <meta
+      name="description"
+      content="Practical, academically transparent workflow for using generative AI in a static multimedia coursework site."
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="theme-editorial d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-expand-lg navbar-light gmp-navbar">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient id="gmpLogoGradAi" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#1b4332" />
+                <stop offset="0.55" stop-color="#2d6a4f" />
+                <stop offset="1" stop-color="#c65d3b" />
+              </linearGradient>
+            </defs>
+            <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#gmpLogoGradAi)" opacity="0.95" />
+            <path
+              d="M18 42c6-14 10-22 14-22s8 8 14 22"
+              fill="none"
+              stroke="#071016"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <circle cx="32" cy="22" r="5" fill="#071016" />
+          </svg>
+          <span class="gmp-brand-title">GenMedia Learn</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#gmpNavAi"
+          aria-controls="gmpNavAi"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="gmpNavAi">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item"><a class="nav-link gmp-nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link gmp-nav-link" href="process.html">Process</a></li>
+            <li class="nav-item"><a class="nav-link gmp-nav-link active" href="ai-workflow.html" aria-current="page">AI workflow</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="flex-grow-1 py-5">
+      <div class="container">
+        <header class="mb-4">
+          <h1 class="h2 gmp-section-title">AI workflow (transparent and review-first)</h1>
+          <p class="gmp-lead mb-0">
+            This page documents how generative tools can assist a static multimedia project without replacing human judgment.
+            It is written for instructors who need to audit methodology quickly.
+          </p>
+        </header>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="gmp-card p-4 h-100">
+              <h2 class="h5 mb-3">Principles we followed</h2>
+              <ul class="mb-0">
+                <li class="mb-2">Separate drafting from verification: treat model output as a rough cut.</li>
+                <li class="mb-2">Prefer short prompts with constraints: audience, tone, page structure, forbidden claims.</li>
+                <li class="mb-2">Check technical nouns against lecture notes (codec names, acronyms, definitions).</li>
+                <li class="mb-0">Keep provenance visible: disclosure on the home page plus this workflow page.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="gmp-card p-4 h-100">
+              <h2 class="h5 mb-3">LMS submission checklist</h2>
+              <ul class="mb-0">
+                <li class="mb-2">Zip contains HTML/CSS/JS + <code>assets/</code> + <code>team_members.txt</code>.</li>
+                <li class="mb-2">All displayed stills are local JPEGs in <code>assets/images/</code>; video is MP4 in <code>assets/video/</code> (or convert to WebP later if the brief requires it).</li>
+                <li class="mb-2">Replace placeholder hosting URL in the footer before final grading.</li>
+                <li class="mb-0">Report PDF stays within the page limit and explains file responsibilities.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <section class="mt-5">
+          <h2 class="h4 gmp-section-title mb-3">Example prompts (copy/paste)</h2>
+          <p class="gmp-footnote mb-4">
+            These are illustrative patterns. Swap bracketed items with your course code, constraints, and filenames.
+          </p>
+
+          <div class="d-grid gap-3">
+            <div class="gmp-card p-4">
+              <h3 class="h6 gmp-kicker mb-2">Example prompt 1 — Page outline</h3>
+              <pre class="mb-0 text-secondary small overflow-auto"><code>You are helping with a static HTML student site. Propose an outline with section ids: about, how, tools, tradeoffs, gallery, video, ethics, ai-note. English only. No backend. No marketing hype.</code></pre>
+            </div>
+            <div class="gmp-card p-4">
+              <h3 class="h6 gmp-kicker mb-2">Example prompt 2 — Explain a concept simply</h3>
+              <pre class="mb-0 text-secondary small overflow-auto"><code>Explain sampling and quantization for audio in 120 words for undergrads. Include one common mistake. Avoid claiming exact exam answers.</code></pre>
+            </div>
+            <div class="gmp-card p-4">
+              <h3 class="h6 gmp-kicker mb-2">Example prompt 3 — Trade-off table copy</h3>
+              <pre class="mb-0 text-secondary small overflow-auto"><code>Write four table rows comparing multimedia trade-offs (image, video, audio, generative drafting). Keep each cell under 12 words. Neutral academic tone.</code></pre>
+            </div>
+            <div class="gmp-card p-4">
+              <h3 class="h6 gmp-kicker mb-2">Example prompt 4 — Image brief (export still)</h3>
+              <pre class="mb-0 text-secondary small overflow-auto"><code>Create a dark educational illustration about RGB cubes and light mixing. No text in the image. High contrast. 16:9. Vector-like shapes.</code></pre>
+            </div>
+            <div class="gmp-card p-4">
+              <h3 class="h6 gmp-kicker mb-2">Example prompt 5 — Alt text</h3>
+              <pre class="mb-0 text-secondary small overflow-auto"><code>Write concise alt text (max 140 chars) for a WebP figure showing a video timeline abstraction. No filename references.</code></pre>
+            </div>
+            <div class="gmp-card p-4">
+              <h3 class="h6 gmp-kicker mb-2">Example prompt 6 — Report paragraph</h3>
+              <pre class="mb-0 text-secondary small overflow-auto"><code>Summarize what main.js does in 6 sentences for a PDF report: IntersectionObserver nav highlight + optional video duration. Mention graceful degradation.</code></pre>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="section-ruled py-4 mt-auto">
+      <div class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-2">
+        <p class="gmp-footnote mb-0">© <span id="gmp-year-ai"></span> GenMedia Learn</p>
+        <a class="btn btn-sm btn-outline-light" href="index.html">Return home</a>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.getElementById("gmp-year-ai").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>

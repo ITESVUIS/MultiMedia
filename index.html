@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GenMedia Learn — Multimedia &amp; Generative AI Study Companion</title>
+    <meta
+      name="description"
+      content="A static student companion site about digital multimedia foundations and responsible generative-AI workflows."
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="theme-editorial d-flex flex-column min-vh-100">
+    <!-- Top navigation: fixed for quick jumps on a long landing page -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top gmp-navbar">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient id="gmpLogoGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#1b4332" />
+                <stop offset="0.55" stop-color="#2d6a4f" />
+                <stop offset="1" stop-color="#c65d3b" />
+              </linearGradient>
+            </defs>
+            <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#gmpLogoGrad)" opacity="0.95" />
+            <path
+              d="M18 42c6-14 10-22 14-22s8 8 14 22"
+              fill="none"
+              stroke="#071016"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <circle cx="32" cy="22" r="5" fill="#071016" />
+          </svg>
+          <span class="gmp-brand-title">GenMedia Learn</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#gmpNav"
+          aria-controls="gmpNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="gmpNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link gmp-nav-link" data-nav-section="about" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link gmp-nav-link" data-nav-section="how" href="#how">How it works</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link gmp-nav-link" data-nav-section="tools" href="#tools">Tools</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link gmp-nav-link" data-nav-section="tradeoffs" href="#tradeoffs">Trade-offs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link gmp-nav-link" data-nav-section="gallery" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link gmp-nav-link" data-nav-section="video" href="#video">Video</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link gmp-nav-link" data-nav-section="ethics" href="#ethics">Ethics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link gmp-nav-link" data-nav-section="ai-note" href="#ai-note">AI note</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link gmp-nav-link" href="process.html">Process</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link gmp-nav-link" href="ai-workflow.html">AI workflow</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="gmp-hero">
+      <div class="gmp-hero__backdrop" aria-hidden="true"></div>
+      <div class="container gmp-hero__inner py-5">
+        <div class="row align-items-end g-4">
+          <div class="col-lg-8">
+            <p class="gmp-pill mb-3"><span aria-hidden="true">▸</span> Student project · Static site · Bootstrap 5</p>
+            <h1 class="display-5 fw-bold mb-3">Learn multimedia ideas without installing heavy tools</h1>
+            <p class="lead gmp-lead mb-4">
+              GenMedia Learn is a compact reference for sampling, color spaces, compression intuition, and practical
+              generative-AI guardrails. It is designed for quick revision before labs and exams—clear wording, strong
+              contrast, and real media embedded locally.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a class="btn btn-lg btn-primary" href="#how">Start with the pipeline</a>
+              <a class="btn btn-lg btn-outline-light" href="ai-workflow.html">See our AI workflow</a>
+            </div>
+            <p class="gmp-footnote mt-3 mb-0">
+              Replace the hosting link in the footer after you publish the folder as-is.
+            </p>
+          </div>
+          <div class="col-lg-4">
+            <div class="gmp-card p-4">
+              <h2 class="h6 text-uppercase gmp-footnote mb-3 fw-bold">What you will find here</h2>
+              <ul class="list-unstyled m-0 d-grid gap-2">
+                <li class="d-flex gap-2"><span class="gmp-dot" aria-hidden="true">●</span> Local JPEG stills + one MP4 overview</li>
+                <li class="d-flex gap-2"><span class="gmp-dot" aria-hidden="true">●</span> Plain-English trade-offs (lossy vs lossless)</li>
+                <li class="d-flex gap-2"><span class="gmp-dot" aria-hidden="true">●</span> Ethics + disclosure for generated content</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-grow-1">
+      <section id="about" class="py-5">
+        <div class="container">
+          <h2 class="gmp-section-title h3 mb-3">About this site</h2>
+          <p class="gmp-lead mb-4">
+            This is a coursework static website for a multimedia systems module. It explains a few core ideas students
+            revisit often: how continuous signals become discrete files, why codecs exist, and how generative tools can
+            speed up drafting while still needing human verification.
+          </p>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="gmp-card p-4 h-100">
+                <h3 class="h5 mb-2">Grounded in course themes</h3>
+                <p class="mb-0 gmp-footnote">
+                  Color models, raster grids, audio sampling, and video motion compensation are referenced at a conceptual
+                  level so you can connect the UI to your lecture notes.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="gmp-card p-4 h-100">
+                <h3 class="h5 mb-2">Built to be lightweight</h3>
+                <p class="mb-0 gmp-footnote">
+                  No server code: only HTML/CSS/JS. Media files live under <code>assets/</code> so the project is easy to
+                  zip and upload.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="gmp-card p-4 h-100">
+                <h3 class="h5 mb-2">Accessibility-minded defaults</h3>
+                <p class="mb-0 gmp-footnote">
+                  Semantic sections, readable contrast, captions in figures, and reduced-motion friendly transitions.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="py-5 section-ruled">
+        <div class="container">
+          <h2 class="gmp-section-title h3 mb-3">How multimedia becomes a file</h2>
+          <p class="gmp-lead mb-4">
+            Most media you see on the web is stored as numbers. Two steps appear again and again:
+            <strong>sampling</strong> (taking measurements in time or space) and <strong>quantization</strong> (mapping
+            measurements to a finite set of levels). Codecs then compress redundancy—sometimes losslessly, often lossily.
+          </p>
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <div class="gmp-card p-4 h-100">
+                <h3 class="h5 mb-3">A simple mental model</h3>
+                <ol class="mb-0">
+                  <li class="mb-2">Capture: camera microphone or synthetic graphics produce a continuous phenomenon.</li>
+                  <li class="mb-2">Digitize: sample + quantize to pixels or audio frames.</li>
+                  <li class="mb-2">Encode: pack bits using transforms (for example DCT in JPEG) and entropy coding.</li>
+                  <li>Deliver: store/transmit; decode in the browser or player.</li>
+                </ol>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="gmp-card p-4 h-100">
+                <h3 class="h5 mb-3">Why students care</h3>
+                <p class="mb-2 gmp-footnote">
+                  When you choose a bitrate or export preset, you are choosing a trade-off between fidelity, latency, and
+                  file size. The same trade-off shows up in streaming, conferencing, and game audio.
+                </p>
+                <p class="mb-0 gmp-footnote">
+                  If a concept feels abstract, jump to the gallery and video: the visuals are meant to anchor the words.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tools" class="py-5 section-ruled">
+        <div class="container">
+          <h2 class="gmp-section-title h3 mb-3">Tools referenced in class (not required to install)</h2>
+          <p class="gmp-lead mb-4">
+            Course notes often mention industry tools. You do not need licenses to understand the ideas—treat these as
+            examples of categories: raster editors, vector editors, DAWs, and NLEs.
+          </p>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-3">
+              <div class="gmp-card p-3 h-100">
+                <h3 class="h6 mb-2">Imaging</h3>
+                <p class="gmp-footnote mb-0">Raster workflows (layers, selections) vs vector workflows (paths, shapes).</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="gmp-card p-3 h-100">
+                <h3 class="h6 mb-2">Audio</h3>
+                <p class="gmp-footnote mb-0">Waveforms, clipping, noise reduction, and export formats (PCM vs compressed).</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="gmp-card p-3 h-100">
+                <h3 class="h6 mb-2">Video</h3>
+                <p class="gmp-footnote mb-0">Timelines, GOP ideas, and why motion vectors matter for bitrate.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="gmp-card p-3 h-100">
+                <h3 class="h6 mb-2">Web delivery</h3>
+                <p class="gmp-footnote mb-0">JPEG/WEBP for stills (this build ships JPEG), MP4/H.264 for short clips.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tradeoffs" class="py-5 section-ruled">
+        <div class="container">
+          <h2 class="gmp-section-title h3 mb-3">Trade-offs that show up in real projects</h2>
+          <div class="table-responsive gmp-card gmp-table-wrap">
+            <table class="table table-striped gmp-table mb-0 align-middle">
+              <thead>
+                <tr>
+                  <th scope="col">Topic</th>
+                  <th scope="col">What you gain</th>
+                  <th scope="col">What you may lose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Higher chroma subsampling (e.g., 4:2:0)</td>
+                  <td>Smaller files, faster streaming</td>
+                  <td>Fine color edges can fray in some scenes</td>
+                </tr>
+                <tr>
+                  <td>Lossy image export (JPEG)</td>
+                  <td>Strong compression for photos</td>
+                  <td>Generation loss if you re-save repeatedly</td>
+                </tr>
+                <tr>
+                  <td>Short GOP / frequent I-frames</td>
+                  <td>Easier seeking and scrubbing</td>
+                  <td>Larger size at the same perceptual quality</td>
+                </tr>
+                <tr>
+                  <td>Generative drafting</td>
+                  <td>Speed for outlines and variants</td>
+                  <td>Risk of plausible-but-wrong technical details</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="gmp-footnote mt-3 mb-0">
+            Use the table as a checklist when you justify decisions in your report: tie each choice to requirements and
+            constraints.
+          </p>
+        </div>
+      </section>
+
+      <section id="gallery" class="py-5 section-ruled">
+        <div class="container">
+          <h2 class="gmp-section-title h3 mb-3">Gallery (local JPEG exports)</h2>
+          <p class="gmp-lead mb-4">
+            These files live under <code>assets/images/</code> and match your current export names on disk (bundled with the
+            project folder).
+          </p>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <figure class="gmp-card p-3 mb-0">
+                <img
+                  class="img-fluid rounded"
+                  src="assets/images/STYLE_PREFIX_Concept_RGB_...or_cubes_and_light_mixing.jpeg"
+                  width="1200"
+                  height="675"
+                  alt="Diagram-style illustration about color channels and digital imaging"
+                  loading="lazy"
+                />
+                <figcaption>Figure 1 — Color and channels: from continuous light to discrete samples.</figcaption>
+              </figure>
+            </div>
+            <div class="col-md-6">
+              <figure class="gmp-card p-3 mb-0">
+                <img
+                  class="img-fluid rounded"
+                  src="assets/images/video_frames_and_timeline_blocks.jpeg"
+                  width="1200"
+                  height="675"
+                  alt="Abstract visualization of a video timeline and frames"
+                  loading="lazy"
+                />
+                <figcaption>Figure 2 — Time-based media: frames, timing, and compression intuition.</figcaption>
+              </figure>
+            </div>
+            <div class="col-md-6">
+              <figure class="gmp-card p-3 mb-0">
+                <img
+                  class="img-fluid rounded"
+                  src="assets/images/audio_waveform_and_sampling_dots.jpeg"
+                  width="1200"
+                  height="675"
+                  alt="Waveform concept for digital audio sampling"
+                  loading="lazy"
+                />
+                <figcaption>Figure 3 — Audio sampling: measuring pressure over time, then quantizing.</figcaption>
+              </figure>
+            </div>
+            <div class="col-md-6">
+              <figure class="gmp-card p-3 mb-0">
+                <img
+                  class="img-fluid rounded"
+                  src="assets/images/neural_network_nodes_sugg...stract_not_photorealistic.jpeg"
+                  width="1200"
+                  height="675"
+                  alt="Abstract generative model graph with nodes and edges"
+                  loading="lazy"
+                />
+                <figcaption>Figure 4 — Generative workflows: fast drafts still need verification.</figcaption>
+              </figure>
+            </div>
+            <div class="col-12">
+              <figure class="gmp-card p-3 mb-0">
+                <img
+                  class="img-fluid rounded"
+                  src="assets/images/Style_clean_modern_educat...tudents_consistent_series.jpeg"
+                  width="1200"
+                  height="675"
+                  alt="Style mood board used as a consistent visual language reference"
+                  loading="lazy"
+                />
+                <figcaption>Figure 5 — Shared style cues used across the illustration set (consistency pass).</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="video" class="py-5 section-ruled">
+        <div class="container">
+          <h2 class="gmp-section-title h3 mb-3">Site overview video (MP4)</h2>
+          <p class="gmp-lead mb-2">
+            The clip below is stored locally at <code>assets/video/</code> under the exported filename you generated.
+            Use controls to pause and rewatch sections while you read.
+          </p>
+          <p class="small gmp-footnote mb-4" data-video-duration></p>
+          <div class="gmp-card p-2 gmp-video-frame">
+            <video
+              class="w-100"
+              controls
+              playsinline
+              preload="metadata"
+              poster="assets/images/STYLE_PREFIX_Thumbnail_fo...ry_readable_at_small_size.jpeg"
+              data-site-video
+            >
+              <source src="assets/video/Create_a_60_90_second_cal...no_copyrighted_characters.mp4" type="video/mp4" />
+              Your browser does not support embedded MP4 playback. Download the file from the assets folder instead.
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <section id="ethics" class="py-5 section-ruled">
+        <div class="container">
+          <h2 class="gmp-section-title h3 mb-3">Ethics and academic integrity</h2>
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <div class="gmp-card p-4 h-100">
+                <h3 class="h5 mb-3">Cite your tools</h3>
+                <p class="gmp-footnote mb-0">
+                  If you use generative assistants, say so. Explain what was human-reviewed, especially formulas, standards
+                  names, and numeric claims. Screenshots and media should be your own or clearly licensed.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="gmp-card p-4 h-100">
+                <h3 class="h5 mb-3">Avoid misleading “perfect” demos</h3>
+                <p class="gmp-footnote mb-0">
+                  Real compression artifacts, bandwidth limits, and accessibility needs are part of professional work.
+                  Showing only ideal cases can hide important failure modes.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="ai-note" class="py-5 section-ruled">
+        <div class="container">
+          <h2 class="gmp-section-title h3 mb-3">AI disclosure</h2>
+          <div class="gmp-card p-4 gmp-disclosure">
+            <p class="mb-2">
+              Parts of the explanatory text were drafted with a large language model, then edited by the team for accuracy,
+              tone, and alignment with the course brief. Image prompts were also used to produce the JPEG stills; final crops
+              and compression settings were chosen manually.
+            </p>
+            <p class="mb-0 gmp-footnote">
+              For a step-by-step description of prompts and review habits, open
+              <a href="ai-workflow.html">AI workflow</a>. For production milestones mapped to grading criteria, open
+              <a href="process.html">Process</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="section-ruled py-4 mt-auto">
+      <div class="container d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3">
+        <div>
+          <p class="mb-1">
+            <strong>GenMedia Learn</strong> — static coursework site (multimedia systems).
+          </p>
+          <p class="gmp-footnote mb-0">
+            Hosted copy (replace before submission):
+            <a href="https://your-free-host-domain.example/">https://your-free-host-domain.example/</a>
+          </p>
+          <p class="gmp-footnote mb-0">© <span id="gmp-year"></span> Team project. All rights reserved for coursework use.</p>
+        </div>
+        <a class="btn btn-outline-light" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/main.js"></script>
+    <script>
+      // Keep the footer year accurate without manual edits each year.
+      document.getElementById("gmp-year").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>
